@@ -37,3 +37,17 @@ No recruitment or interviews will begin until the relevant ethical, organisation
 
 ## 6. Outstanding decisions
 Record the relevant advice, approval requirements and decisions before proceeding.
+
+## 7. Project classification and ownership
+
+- Project owner: Independent individual developer.
+- Project purpose: Healthcare technology product discovery and professional portfolio development.
+- University sponsorship: None.
+- NHS sponsorship: None.
+- Current activity: Desk research and product discovery planning.
+- Research involving NHS staff: Not yet started.
+- NHS organisational access: Not yet requested.
+
+The project owner will establish whether planned interviews constitute
+research and identify any relevant ethical, organisational and data
+protection requirements before recruitment or data collection.
